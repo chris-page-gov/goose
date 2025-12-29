@@ -19,7 +19,7 @@
         "terminal.integrated.defaultProfile.linux": "/bin/bash"
       }
     },
-    "postCreateCommand": "cargo build",
+    "postCreateCommand": "cargo build -j1",
     "remoteUser": "vscode",
     "mounts": [
       "source=${localWorkspaceFolder}/crates,target=/workspace/crates,type=bind"
